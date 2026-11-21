@@ -2,6 +2,8 @@
 
 ## November 2026
 
+[French-Moroccan - NAD (ناض)](https://stroomtv.bandcamp.com/album/nad) <- Awesome. A kind of French-Moroccan FITH, cool to find this.
+
 [Ana Lua Caiano - Full Discography](https://analuacaiano.bandcamp.com/) <- Really good. Adjacent to Cocanha and Tarta Relena.
 
 [Nirosta Steel - MY SKYSCRAPER](https://ulyssa.bandcamp.com/album/my-skyscraper) <- Instant classic. Friend, neighbor, collaborator and co-conspirator of Arthur Russell.
