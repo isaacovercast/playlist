@@ -23,3 +23,5 @@
 [Com Truise - In Decay](https://comtruise.bandcamp.com/album/in-decay)
 
 [Tycho - Dive](https://tycho.bandcamp.com/album/dive)
+
+[TR/ST - Destroyer Vol 1 & 2](https://trst.bandcamp.com/album/destroyer-vol-1-2)
