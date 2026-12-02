@@ -2,7 +2,9 @@
 
 ## November 2026
 
-[French-Moroccan - NAD (ناض)](https://stroomtv.bandcamp.com/album/nad) <- Awesome. A kind of French-Moroccan FITH, cool to find this.
+[Basma & Temir Alcy - NAD (ناض)](https://stroomtv.bandcamp.com/album/nad) <- Awesome. A kind of French-Moroccan FITH, cool to find this. (Of course Temir Alcy is a pseudonym of Enir Da (FITH), it was obvious on first listen.)
+* [Temir Alcy - Temir Alcy](https://stroomtv.bandcamp.com/album/temir-alcy)
+* [Enir Da - Silence](https://toosoontapes.bandcamp.com/album/silence)
 
 [Ana Lua Caiano - Full Discography](https://analuacaiano.bandcamp.com/) <- Really good. Adjacent to Cocanha and Tarta Relena.
 
