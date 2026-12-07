@@ -26,6 +26,9 @@
 * [Alice in the Cities (Wim Wenders, 1974)](https://en.wikipedia.org/wiki/Alice_in_the_Cities)
 * [Rusalochka (1976)](https://www.youtube.com/watch?v=XDLNOFhA9Ro)
 * [Marketa Lazarová (1967)](https://www.youtube.com/watch?v=GR7YXgF3pPY)
+* [Love and Pop](https://www.youtube.com/watch?v=kqrH02VAWHk)
+* [Butoh: Body on the Edge of Crisis (1990)](https://www.youtube.com/watch?v=IKqU1Ax25PA)
+* [O Fantasma](https://tubitv.com/movies/717278/o-fantasma)
 
 ## Scifi
 * [Until the End of the World](https://en.wikipedia.org/wiki/Until_the_End_of_the_World)
