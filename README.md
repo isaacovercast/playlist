@@ -1,5 +1,9 @@
 # playlist
 
+## December 2026
+
+[Current 93 - Sleep Has His House](https://current931.bandcamp.com/album/sleep-has-his-house-original-master-tape-edition) <- Excellent
+
 ## November 2026
 
 [Basma & Temir Alcy - NAD (ناض)](https://stroomtv.bandcamp.com/album/nad) <- Awesome. A kind of French-Moroccan FITH, cool to find this. (Of course Temir Alcy is a pseudonym of Enir Da (FITH), it was obvious on first listen.)
